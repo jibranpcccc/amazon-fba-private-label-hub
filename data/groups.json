@@ -1,5 +1,24 @@
 [
   {
+    "id": "amazon-fba-private-label-brand-scaling-hub-discord-19",
+    "title": "Shopify Official Community Discord",
+    "platform": "Discord",
+    "category": "Store Architecture",
+    "memberCount": "78,000+ members",
+    "description": "Official community for building DTC storefronts, Liquid theme development, app integrations, and omnichannel sales.",
+    "joinUrl": "https://discord.gg/shopify",
+    "tags": [
+      "shopify",
+      "discord",
+      "storefront",
+      "dtc"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "amazon-fba-private-label-brand-scaling-hub-discord-18",
     "title": "Dropshipping & Ecom Discord Lounge",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -948,24 +967,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "amazon-fba-private-label-brand-scaling-hub-discord-19",
-    "title": "Shopify Official Community Discord",
-    "platform": "Discord",
-    "category": "Store Architecture",
-    "memberCount": "78,000+ members",
-    "description": "Official community for building DTC storefronts, Liquid theme development, app integrations, and omnichannel sales.",
-    "joinUrl": "https://discord.gg/shopify",
-    "tags": [
-      "shopify",
-      "discord",
-      "storefront",
-      "dtc"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "amazon-fba-private-label-brand-scaling-hub-telegram-20",
